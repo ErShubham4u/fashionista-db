@@ -1,0 +1,10 @@
+{
+  "name": "json-server-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "json-server --host 0.0.0.0 --watch db.json --port 3001"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
